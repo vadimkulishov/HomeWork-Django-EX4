@@ -1,0 +1,10 @@
+<h1>Наши услуги</h1>
+
+{% for service in services %}
+    <div>
+        <h3>{{ service.title }}</h3>
+        <p>{{ service.description }}</p>
+        <p>Цена: {{ service.price }}</p>
+        <p>Длительность: {{ service.duration }} мин</p>
+    </div>
+{% endfor %}

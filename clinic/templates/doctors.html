@@ -1,0 +1,9 @@
+<h1>Наши врачи</h1>
+
+{% for doctor in doctors %}
+    <div>
+        <h3>{{ doctor.name }}</h3>
+        <p>Специализация: {{ doctor.specialization }}</p>
+        <p>Опыт: {{ doctor.experience_years }} лет</p>
+    </div>
+{% endfor %}
